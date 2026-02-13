@@ -1,0 +1,2002 @@
+[
+	{
+		"Cuenta": "11100010",
+		"NombreCuenta": "Caja 1",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100015",
+		"NombreCuenta": "Caja chica 1",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100020",
+		"NombreCuenta": "Caja 2",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100025",
+		"NombreCuenta": "Caja chica 2",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100030",
+		"NombreCuenta": "Caja 3",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100035",
+		"NombreCuenta": "Caja chica 3",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100040",
+		"NombreCuenta": "Caja 4",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100045",
+		"NombreCuenta": "Caja chica 4",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100050",
+		"NombreCuenta": "Caja 5",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100055",
+		"NombreCuenta": "Caja chica 5",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100060",
+		"NombreCuenta": "Caja 6",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100065",
+		"NombreCuenta": "Caja chica 6",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100070",
+		"NombreCuenta": "Caja 7",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100075",
+		"NombreCuenta": "Caja chica 7",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100080",
+		"NombreCuenta": "Caja 8",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100085",
+		"NombreCuenta": "Caja chica 8",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100090",
+		"NombreCuenta": "Caja 9",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100095",
+		"NombreCuenta": "Caja chica 9",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100100",
+		"NombreCuenta": "Caja 10",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100105",
+		"NombreCuenta": "Caja chica 10",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100110",
+		"NombreCuenta": "Caja 11",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100115",
+		"NombreCuenta": "Caja chica 11",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100120",
+		"NombreCuenta": "Caja 12",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100125",
+		"NombreCuenta": "Caja chica 12",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100130",
+		"NombreCuenta": "Caja 13",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100135",
+		"NombreCuenta": "Caja chica 13",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100140",
+		"NombreCuenta": "Caja 14",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100145",
+		"NombreCuenta": "Caja chica 14",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100150",
+		"NombreCuenta": "Caja 15",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100155",
+		"NombreCuenta": "Caja chica 15",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100160",
+		"NombreCuenta": "Caja 16",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100165",
+		"NombreCuenta": "Caja chica 16",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100170",
+		"NombreCuenta": "Caja 17",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100175",
+		"NombreCuenta": "Caja chica 17",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100180",
+		"NombreCuenta": "Caja 18",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100185",
+		"NombreCuenta": "Caja chica 18",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100190",
+		"NombreCuenta": "Caja 19",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100195",
+		"NombreCuenta": "Caja chica 19",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100200",
+		"NombreCuenta": "Caja 20",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11100205",
+		"NombreCuenta": "Caja chica 20",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11110100",
+		"NombreCuenta": "Tesorería",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200010",
+		"NombreCuenta": "Bancos 1",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200010",
+		"NombreCuenta": "Bancos 1 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200011",
+		"NombreCuenta": "Bancos 1 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200015",
+		"NombreCuenta": "Bancos 1 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200020",
+		"NombreCuenta": "Bancos 2",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200020",
+		"NombreCuenta": "Bancos 2 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200021",
+		"NombreCuenta": "Bancos 2 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200025",
+		"NombreCuenta": "Bancos 2 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200030",
+		"NombreCuenta": "Bancos 3",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200030",
+		"NombreCuenta": "Bancos 3 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200031",
+		"NombreCuenta": "Bancos 3 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200035",
+		"NombreCuenta": "Bancos 3 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200040",
+		"NombreCuenta": "Bancos 4",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200040",
+		"NombreCuenta": "Bancos 4 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200041",
+		"NombreCuenta": "Bancos 4 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200045",
+		"NombreCuenta": "Bancos 4 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200050",
+		"NombreCuenta": "Bancos 5",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200050",
+		"NombreCuenta": "Bancos 5 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200051",
+		"NombreCuenta": "Bancos 5 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200055",
+		"NombreCuenta": "Bancos 5 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200060",
+		"NombreCuenta": "Bancos 6",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200060",
+		"NombreCuenta": "Bancos 6 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200061",
+		"NombreCuenta": "Bancos 6 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200065",
+		"NombreCuenta": "Bancos 6 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200070",
+		"NombreCuenta": "Bancos 7",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200070",
+		"NombreCuenta": "Bancos 7 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200071",
+		"NombreCuenta": "Bancos 7 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200075",
+		"NombreCuenta": "Bancos 7 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200080",
+		"NombreCuenta": "Bancos 8",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200080",
+		"NombreCuenta": "Bancos 8 Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200081",
+		"NombreCuenta": "Bancos 8 Transitoria Entrada",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200085",
+		"NombreCuenta": "Bancos 8 Transitoria Salida",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200090",
+		"NombreCuenta": "Bancos 9",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200100",
+		"NombreCuenta": "Bancos 10",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200110",
+		"NombreCuenta": "Bancos 11",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200120",
+		"NombreCuenta": "Bancos 12",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200130",
+		"NombreCuenta": "Bancos 13",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200140",
+		"NombreCuenta": "Bancos 14",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200150",
+		"NombreCuenta": "Bancos 15",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200160",
+		"NombreCuenta": "Bancos 16",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200170",
+		"NombreCuenta": "Bancos 17",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200180",
+		"NombreCuenta": "Bancos 18",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200190",
+		"NombreCuenta": "Bancos 19",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200200",
+		"NombreCuenta": "Bancos 20",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200210",
+		"NombreCuenta": "Bancos 21",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200220",
+		"NombreCuenta": "Bancos 22",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200230",
+		"NombreCuenta": "Bancos 23",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200240",
+		"NombreCuenta": "Bancos 24",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200250",
+		"NombreCuenta": "Bancos 25",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200260",
+		"NombreCuenta": "Bancos 26",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200270",
+		"NombreCuenta": "Bancos 27",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200280",
+		"NombreCuenta": "Bancos 28",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200290",
+		"NombreCuenta": "Bancos 29",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200300",
+		"NombreCuenta": "Bancos 30",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200310",
+		"NombreCuenta": "Bancos 31",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200320",
+		"NombreCuenta": "Bancos 32",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200330",
+		"NombreCuenta": "Bancos 33",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200340",
+		"NombreCuenta": "Bancos 34",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200350",
+		"NombreCuenta": "Bancos 35",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200360",
+		"NombreCuenta": "Bancos 36",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200370",
+		"NombreCuenta": "Bancos 37",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200380",
+		"NombreCuenta": "Bancos 38",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200390",
+		"NombreCuenta": "Bancos 39",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200400",
+		"NombreCuenta": "Bancos 40",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200410",
+		"NombreCuenta": "Bancos 41",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200420",
+		"NombreCuenta": "Bancos 42",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200430",
+		"NombreCuenta": "Bancos 43",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200440",
+		"NombreCuenta": "Bancos 44",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200450",
+		"NombreCuenta": "Bancos 45",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200460",
+		"NombreCuenta": "Bancos 46",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200470",
+		"NombreCuenta": "Bancos 47",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200480",
+		"NombreCuenta": "Bancos 48",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200490",
+		"NombreCuenta": "Bancos 49",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200500",
+		"NombreCuenta": "Bancos 50",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200510",
+		"NombreCuenta": "Bancos 51",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200520",
+		"NombreCuenta": "Bancos 52",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200530",
+		"NombreCuenta": "Bancos 53",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200540",
+		"NombreCuenta": "Bancos 54",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200550",
+		"NombreCuenta": "Bancos 55",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200560",
+		"NombreCuenta": "Bancos 56",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200570",
+		"NombreCuenta": "Bancos 57",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200580",
+		"NombreCuenta": "Bancos 58",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200590",
+		"NombreCuenta": "Bancos 59",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200600",
+		"NombreCuenta": "Bancos 60",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200610",
+		"NombreCuenta": "Bancos 61",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200620",
+		"NombreCuenta": "Bancos 62",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200630",
+		"NombreCuenta": "Bancos 63",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200640",
+		"NombreCuenta": "Bancos 64",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200650",
+		"NombreCuenta": "Bancos 65",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200660",
+		"NombreCuenta": "Bancos 66",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200670",
+		"NombreCuenta": "Bancos 67",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200680",
+		"NombreCuenta": "Bancos 68",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200690",
+		"NombreCuenta": "Bancos 69",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200700",
+		"NombreCuenta": "Bancos 70",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200710",
+		"NombreCuenta": "Bancos 71",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200720",
+		"NombreCuenta": "Bancos 72",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200730",
+		"NombreCuenta": "Bancos 73",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200740",
+		"NombreCuenta": "Bancos 74",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200750",
+		"NombreCuenta": "Bancos 75",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200760",
+		"NombreCuenta": "Bancos 76",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200770",
+		"NombreCuenta": "Bancos 77",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200780",
+		"NombreCuenta": "Bancos 78",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200790",
+		"NombreCuenta": "Bancos 79",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200800",
+		"NombreCuenta": "Bancos 80",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200810",
+		"NombreCuenta": "Bancos 81",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200820",
+		"NombreCuenta": "Bancos 82",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200830",
+		"NombreCuenta": "Bancos 83",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200840",
+		"NombreCuenta": "Bancos 84",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200850",
+		"NombreCuenta": "Bancos 85",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200860",
+		"NombreCuenta": "Bancos 86",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200870",
+		"NombreCuenta": "Bancos 87",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200880",
+		"NombreCuenta": "Bancos 88",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200890",
+		"NombreCuenta": "Bancos 89",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200900",
+		"NombreCuenta": "Bancos 90",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200910",
+		"NombreCuenta": "Bancos 91",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200920",
+		"NombreCuenta": "Bancos 92",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200930",
+		"NombreCuenta": "Bancos 93",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200940",
+		"NombreCuenta": "Bancos 94",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200950",
+		"NombreCuenta": "Bancos 95",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200960",
+		"NombreCuenta": "Bancos 96",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200970",
+		"NombreCuenta": "Bancos 97",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200980",
+		"NombreCuenta": "Bancos 98",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11200990",
+		"NombreCuenta": "Bancos 99",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210000",
+		"NombreCuenta": "Inversiones",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210001",
+		"NombreCuenta": "Bancos Solución 1",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210002",
+		"NombreCuenta": "Bancos Solución 2",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210004",
+		"NombreCuenta": "Bancos Solución 4",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210005",
+		"NombreCuenta": "Bancos Solución 5",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210006",
+		"NombreCuenta": "Bancos Solución 6",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210007",
+		"NombreCuenta": "Bancos Solución 7",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210008",
+		"NombreCuenta": "Bancos Solución 8",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210009",
+		"NombreCuenta": "Bancos Solución 9",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11210010",
+		"NombreCuenta": "Bancos Solución 10",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11220000",
+		"NombreCuenta": "Inversiones a corto plazo",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11230000",
+		"NombreCuenta": "Cetes",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11300010",
+		"NombreCuenta": "Inversiones y valores 1 - Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11300010",
+		"NombreCuenta": "Clientes nacionales",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300020",
+		"NombreCuenta": "Inversiones y valores 2 - Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11300020",
+		"NombreCuenta": "Clientes Extranjeros",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300030",
+		"NombreCuenta": "Inversiones y valores 3 - Principal",
+		"Agrupacion": "Caja, Bancos e Inversiones"
+	},
+	{
+		"Cuenta": "11300030",
+		"NombreCuenta": "Cuentas por cobrar diversas",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300040",
+		"NombreCuenta": "Anticipos a Proveedores",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300050",
+		"NombreCuenta": "Anticipos de Impuestos",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "11300060",
+		"NombreCuenta": "Anticipos a contratistas",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300070",
+		"NombreCuenta": "Cuentas por Cobrar a contratistas",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300080",
+		"NombreCuenta": "Deudores diversos",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300090",
+		"NombreCuenta": "Funcionarios y empleados",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300100",
+		"NombreCuenta": "Ingresos por recuperar",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11300110",
+		"NombreCuenta": "IVA pendiente de acreditar",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "11300120",
+		"NombreCuenta": "Otros deudores",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11300130",
+		"NombreCuenta": "Documentos por cobrar",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11400010",
+		"NombreCuenta": "Almacén de Materias Primas",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11400020",
+		"NombreCuenta": "Almacén de Producción en proceso",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11400030",
+		"NombreCuenta": "Almacén de Artículos Terminados",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11400040",
+		"NombreCuenta": "Almacén de Mercancías",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11400050",
+		"NombreCuenta": "Almacén de Refacciones",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11400060",
+		"NombreCuenta": "Anticipos a cuenta de inventarios",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11500010",
+		"NombreCuenta": "IVA acreditable pagado",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "11500020",
+		"NombreCuenta": "IVA acreditable no pagado",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "11500030",
+		"NombreCuenta": "Pagos provisionales",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "11500040",
+		"NombreCuenta": "Seguros y fianzas",
+		"Agrupacion": "Seguros"
+	},
+	{
+		"Cuenta": "11500050",
+		"NombreCuenta": "Rentas pagadas por anticipado",
+		"Agrupacion": "Pagos Anticipados"
+	},
+	{
+		"Cuenta": "11500060",
+		"NombreCuenta": "Intereses pagados por anticipado",
+		"Agrupacion": "Pagos Anticipados"
+	},
+	{
+		"Cuenta": "11500070",
+		"NombreCuenta": "Inversiones en proceso",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11500080",
+		"NombreCuenta": "Otras cuentas por cobrar a corto plazo",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "11600010",
+		"NombreCuenta": "Otros activos a corto plazo",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11700010",
+		"NombreCuenta": "Estimación de cuentas de cobro dudoso",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "11700020",
+		"NombreCuenta": "Reserva para cuentas de cobro dudoso",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12100010",
+		"NombreCuenta": "Terrenos",
+		"Agrupacion": "Terrenos"
+	},
+	{
+		"Cuenta": "12100020",
+		"NombreCuenta": "Edificios",
+		"Agrupacion": "Construcciones"
+	},
+	{
+		"Cuenta": "12100030",
+		"NombreCuenta": "Instalaciones y equipo",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12100040",
+		"NombreCuenta": "Mobiliario y equipo",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12100050",
+		"NombreCuenta": "Equipo de cómputo",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12100060",
+		"NombreCuenta": "Equipo de transporte",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12100070",
+		"NombreCuenta": "Equipo de reparto",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12100080",
+		"NombreCuenta": "Maquinaria y equipo",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12100100",
+		"NombreCuenta": "Clientes nacionales",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12100150",
+		"NombreCuenta": "Clientes SL",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12100200",
+		"NombreCuenta": "Clientes extranjeros",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12100300",
+		"NombreCuenta": "Otros Clientes",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12200010",
+		"NombreCuenta": "Depreciación acumulada de edificios",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12200020",
+		"NombreCuenta": "Depreciación acumulada de mobiliario y equipo",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12200030",
+		"NombreCuenta": "Depreciación acumulada de equipo de cómputo",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12200040",
+		"NombreCuenta": "Depreciación acumulada de equipo de transporte",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12200050",
+		"NombreCuenta": "Depreciación acumulada de equipo de reparto",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12200060",
+		"NombreCuenta": "Depreciación acumulada de maquinaria y equipo",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12300010",
+		"NombreCuenta": "Gastos de instalación",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12300020",
+		"NombreCuenta": "Patentes y marcas",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12300030",
+		"NombreCuenta": "Derechos de autor",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "12300040",
+		"NombreCuenta": "Crédito mercantil",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12300100",
+		"NombreCuenta": "Donativos por recibir",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12400010",
+		"NombreCuenta": "Amortización acumulada de gastos de instalación",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12400020",
+		"NombreCuenta": "Amortización acumulada de patentes y marcas",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12400030",
+		"NombreCuenta": "Amortización acumulada de derechos de autor",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "12400040",
+		"NombreCuenta": "Amortización acumulada de crédito mercantil",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12500010",
+		"NombreCuenta": "Inversiones en subsidiarias",
+		"Agrupacion": "Inversiones en Acciones"
+	},
+	{
+		"Cuenta": "12500020",
+		"NombreCuenta": "Inversiones en asociadas",
+		"Agrupacion": "Inversiones en Acciones"
+	},
+	{
+		"Cuenta": "12500030",
+		"NombreCuenta": "Inversiones en otras empresas",
+		"Agrupacion": "Inversiones en Acciones"
+	},
+	{
+		"Cuenta": "12500040",
+		"NombreCuenta": "Inversiones en bienes raíces",
+		"Agrupacion": "Terrenos"
+	},
+	{
+		"Cuenta": "12500050",
+		"NombreCuenta": "Otros activos a largo plazo",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "12500100",
+		"NombreCuenta": "Deudores Diversos nacionales",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12500300",
+		"NombreCuenta": "Otros Deudores Diversos",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12500400",
+		"NombreCuenta": "Gastos por comprobar",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12500500",
+		"NombreCuenta": "Funcionarios y empleados",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12500509",
+		"NombreCuenta": "CI Funcionarios y empleados",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12500800",
+		"NombreCuenta": "Fondos bajo custodia por cobrar CP - recuperación",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12700100",
+		"NombreCuenta": "Anticipo a proveedores",
+		"Agrupacion": "Cuentas por Cobrar"
+	},
+	{
+		"Cuenta": "12800100",
+		"NombreCuenta": "Impuesto sobre la renta anticipado",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "12800150",
+		"NombreCuenta": "Impuesto a los Depósitos en Efectivo",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "12800200",
+		"NombreCuenta": "IVA acreditable",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "12800205",
+		"NombreCuenta": "IVA efectivamente pagado",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "12800300",
+		"NombreCuenta": "IVA acreditable no pagado",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "12800400",
+		"NombreCuenta": "IVA acreditable a favor",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "12800600",
+		"NombreCuenta": "Impuestos por recuperar",
+		"Agrupacion": "Impuestos a Favor"
+	},
+	{
+		"Cuenta": "14200100",
+		"NombreCuenta": "Participación en sociedades - del Grupo",
+		"Agrupacion": "Inversiones en Acciones"
+	},
+	{
+		"Cuenta": "15100450",
+		"NombreCuenta": "Ampliaciones y mejoras a inmuebles arrendados",
+		"Agrupacion": "Construcciones"
+	},
+	{
+		"Cuenta": "15100600",
+		"NombreCuenta": "Mobiliario y equipo oficina",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "15100700",
+		"NombreCuenta": "Equipo de cómputo",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "15100800",
+		"NombreCuenta": "Equipo de transporte",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "15100900",
+		"NombreCuenta": "Mobiliario y equipo",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "15200450",
+		"NombreCuenta": "Amortn. acum. ampliaciones y mejoras a inmuebles",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "15200600",
+		"NombreCuenta": "Depreciación acumulada mobiliario y equipo oficina",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "15200700",
+		"NombreCuenta": "Depn acum epo cómputo",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "15200800",
+		"NombreCuenta": "Depreciación acumulada de equipo transporte",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "15200900",
+		"NombreCuenta": "Depreciación acumulada de mobiliario y equipo",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "17200100",
+		"NombreCuenta": "Depósitos en garantía a corto plazo",
+		"Agrupacion": "Depositos en garantia"
+	},
+	{
+		"Cuenta": "17200200",
+		"NombreCuenta": "Depósitos en garantía a largo plazo",
+		"Agrupacion": "Depósitos en Garantia"
+	},
+	{
+		"Cuenta": "17500050",
+		"NombreCuenta": "Inmovilizado inmaterial en curso",
+		"Agrupacion": "Construcciones"
+	},
+	{
+		"Cuenta": "17500100",
+		"NombreCuenta": "Activos intangibles",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "17500199",
+		"NombreCuenta": "CI Activos intangibles",
+		"Agrupacion": "Mobiliario,Maquinaria y Equipo"
+	},
+	{
+		"Cuenta": "17550100",
+		"NombreCuenta": "Amort acum Activos intangibles",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "17550199",
+		"NombreCuenta": "CI Amort acum Activos intangibles",
+		"Agrupacion": "Depreciacion Acumulada"
+	},
+	{
+		"Cuenta": "21100010",
+		"NombreCuenta": "Proveedores Nacionales",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21100020",
+		"NombreCuenta": "Proveedores Extranjeros",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21100030",
+		"NombreCuenta": "Acreedores diversos",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21100040",
+		"NombreCuenta": "Anticipos de clientes",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21100050",
+		"NombreCuenta": "IVA trasladado cobrado",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100060",
+		"NombreCuenta": "IVA trasladado no cobrado",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100070",
+		"NombreCuenta": "ISR retenido",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100080",
+		"NombreCuenta": "Retenciones de IVA",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100090",
+		"NombreCuenta": "Otras retenciones",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100100",
+		"NombreCuenta": "Impuestos por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100110",
+		"NombreCuenta": "Cuotas de seguridad social por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "21100120",
+		"NombreCuenta": "Dividendos por pagar",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21100130",
+		"NombreCuenta": "Documentos por pagar a corto plazo",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21200010",
+		"NombreCuenta": "Préstamos bancarios a corto plazo",
+		"Agrupacion": "Créditos Bancarios"
+	},
+	{
+		"Cuenta": "21200020",
+		"NombreCuenta": "Préstamos de otras instituciones a corto plazo",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "21200030",
+		"NombreCuenta": "Intereses por pagar a corto plazo",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "21300010",
+		"NombreCuenta": "Rentas cobradas por anticipado",
+		"Agrupacion": "Anticipo de Rentas"
+	},
+	{
+		"Cuenta": "21300020",
+		"NombreCuenta": "Intereses cobrados por anticipado",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "21300030",
+		"NombreCuenta": "Otros ingresos cobrados por anticipado",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "21400010",
+		"NombreCuenta": "Otros pasivos a corto plazo",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "22100010",
+		"NombreCuenta": "Préstamos bancarios a largo plazo",
+		"Agrupacion": "Créditos Bancarios"
+	},
+	{
+		"Cuenta": "22100020",
+		"NombreCuenta": "Préstamos de otras instituciones a largo plazo",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "22100030",
+		"NombreCuenta": "Documentos por pagar a largo plazo",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "22100100",
+		"NombreCuenta": "Proveedores nacionales",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "22100200",
+		"NombreCuenta": "Proveedores extranjeros",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "22200010",
+		"NombreCuenta": "Reserva para jubilaciones",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "22200020",
+		"NombreCuenta": "Reserva para pasivos contingentes",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "22200030",
+		"NombreCuenta": "Otros pasivos a largo plazo",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "23100100",
+		"NombreCuenta": "Sueldos por pagar",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100110",
+		"NombreCuenta": "Sueldos por pagar",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100200",
+		"NombreCuenta": "Fondo de ahorro por pagar",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100210",
+		"NombreCuenta": "Caja de ahorro por pagar",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100250",
+		"NombreCuenta": "PTU por pagar",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100300",
+		"NombreCuenta": "Otras obligaciones laborales a corto plazo",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100302",
+		"NombreCuenta": "Provisión aguinaldo",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100303",
+		"NombreCuenta": "Provisión prima vacacional",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23100304",
+		"NombreCuenta": "Provisión vales de despensa",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23300100",
+		"NombreCuenta": "Acreedores Diversos nacionales",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23300150",
+		"NombreCuenta": "Descuentos nómina",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23300160",
+		"NombreCuenta": "Descuentos por créditos para vivienda",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23300200",
+		"NombreCuenta": "Acreedores Diversos extranjeros",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23300250",
+		"NombreCuenta": "Depósitos no identificados",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23300300",
+		"NombreCuenta": "Otros Acreedores Diversos",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "23400200",
+		"NombreCuenta": "Fondos bajo custodia por pagar - devolución",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "24100100",
+		"NombreCuenta": "Impuesto sobre la renta de la sociedad por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100120",
+		"NombreCuenta": "IETU por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100200",
+		"NombreCuenta": "IVA trasladado",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100205",
+		"NombreCuenta": "IVA efectivamente cobrado",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100300",
+		"NombreCuenta": "IVA por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100400",
+		"NombreCuenta": "Impuestos locales sobre nómina por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100500",
+		"NombreCuenta": "Aportaciones para el retiro",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100600",
+		"NombreCuenta": "Aportaciones para vivienda",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24100700",
+		"NombreCuenta": "Otros impuestos por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200100",
+		"NombreCuenta": "ISR retenido a empleados",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200105",
+		"NombreCuenta": "Subsidio al empleo",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200200",
+		"NombreCuenta": "ISR retenido por honorarios",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200205",
+		"NombreCuenta": "ISR retenido por arrendamiento",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200207",
+		"NombreCuenta": "ISR retenido asimilados",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200214",
+		"NombreCuenta": "ISR retenido 1.25% RESICO",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200215",
+		"NombreCuenta": "ISR retenido a extranjeros",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200300",
+		"NombreCuenta": "IVA retenido por honorarios",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200305",
+		"NombreCuenta": "IVA retenido por arrendamiento",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200400",
+		"NombreCuenta": "IVA retenido a fletes",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200500",
+		"NombreCuenta": "Cuotas de seguridad social por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200502",
+		"NombreCuenta": "Cuotas de cesantía y vejez por pagar",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "24200600",
+		"NombreCuenta": "Otras retenciones",
+		"Agrupacion": "Impuestos por Pagar"
+	},
+	{
+		"Cuenta": "25100100",
+		"NombreCuenta": "Fondo de pensiones",
+		"Agrupacion": "Impuestos Diferidos_"
+	},
+	{
+		"Cuenta": "25100200",
+		"NombreCuenta": "Reserva por antigüedad",
+		"Agrupacion": "Impuestos Diferidos_"
+	},
+	{
+		"Cuenta": "27100100",
+		"NombreCuenta": "Anticipos de clientes nacionales",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "27100120",
+		"NombreCuenta": "Anticipos de clientes SL",
+		"Agrupacion": "Cuentas por Pagar"
+	},
+	{
+		"Cuenta": "31000100",
+		"NombreCuenta": "Capital social suscrito",
+		"Agrupacion": "Capital Social"
+	},
+	{
+		"Cuenta": "31000150",
+		"NombreCuenta": "Capital Social Variable",
+		"Agrupacion": "Capital Social"
+	},
+	{
+		"Cuenta": "31000200",
+		"NombreCuenta": "Capital social no suscrito",
+		"Agrupacion": "Capital Social"
+	},
+	{
+		"Cuenta": "31000300",
+		"NombreCuenta": "Partes sociales",
+		"Agrupacion": "Capital Social"
+	},
+	{
+		"Cuenta": "31100010",
+		"NombreCuenta": "Capital social",
+		"Agrupacion": "Capital Social"
+	},
+	{
+		"Cuenta": "31100020",
+		"NombreCuenta": "Aportaciones para futuros aumentos de capital",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "31200010",
+		"NombreCuenta": "Reserva legal",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "31200020",
+		"NombreCuenta": "Reserva de reinversión",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "31200030",
+		"NombreCuenta": "Otras reservas",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	},
+	{
+		"Cuenta": "31300010",
+		"NombreCuenta": "Utilidades acumuladas",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "31300020",
+		"NombreCuenta": "Pérdidas acumuladas",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "31400010",
+		"NombreCuenta": "Resultado del ejercicio",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "34000100",
+		"NombreCuenta": "Resultado del ejercicio (automática)",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "35000100",
+		"NombreCuenta": "Resultado de ejercicios anteriores (manual)",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "37000410",
+		"NombreCuenta": "Actualización resultados anteriores por arrastre",
+		"Agrupacion": "Resultado de Ejercicios Anteriores"
+	},
+	{
+		"Cuenta": "41100010",
+		"NombreCuenta": "Ventas nacionales",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41100020",
+		"NombreCuenta": "Ventas al extranjero",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41100030",
+		"NombreCuenta": "Devoluciones sobre ventas",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41100040",
+		"NombreCuenta": "Descuentos sobre ventas",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41100900",
+		"NombreCuenta": "Ingresos por servicios profesionales",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41102200",
+		"NombreCuenta": "Ingresos por renta de inmuebles",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41103200",
+		"NombreCuenta": "Cobro de servicios",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41109000",
+		"NombreCuenta": "Otros ingresos operativos",
+		"Agrupacion": "Otros Ingresos"
+	},
+	{
+		"Cuenta": "41200010",
+		"NombreCuenta": "Otros ingresos",
+		"Agrupacion": "Otros Ingresos"
+	},
+	{
+		"Cuenta": "41200020",
+		"NombreCuenta": "Productos financieros",
+		"Agrupacion": "Otros Ingresos_"
+	},
+	{
+		"Cuenta": "41200030",
+		"NombreCuenta": "Ganancia por venta de activo fijo",
+		"Agrupacion": "Otros Ingresos"
+	},
+	{
+		"Cuenta": "41200040",
+		"NombreCuenta": "Subsidios y donaciones recibidas",
+		"Agrupacion": "Otros Ingresos"
+	},
+	{
+		"Cuenta": "41200100",
+		"NombreCuenta": "Ventas",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "41200500",
+		"NombreCuenta": "Devoluciones en ventas",
+		"Agrupacion": "Ingresos por Actividad"
+	},
+	{
+		"Cuenta": "42100100",
+		"NombreCuenta": "Intereses ganados en inversiones financieras",
+		"Agrupacion": "Otros Ingresos_"
+	},
+	{
+		"Cuenta": "42100501",
+		"NombreCuenta": "Utilidad cambiaria de Disponible",
+		"Agrupacion": "Otros Ingresos_"
+	},
+	{
+		"Cuenta": "42100502",
+		"NombreCuenta": "Utilidad cambiaria de Deudores",
+		"Agrupacion": "Otros Ingresos_"
+	},
+	{
+		"Cuenta": "42100505",
+		"NombreCuenta": "Utilidad cambiaria de Obligaciones financieras",
+		"Agrupacion": "Otros Ingresos_"
+	},
+	{
+		"Cuenta": "42100506",
+		"NombreCuenta": "Utilidad cambiaria de Proveedores",
+		"Agrupacion": "Otros Ingresos_"
+	},
+	{
+		"Cuenta": "42200100",
+		"NombreCuenta": "Otros ingresos",
+		"Agrupacion": "Otros Ingresos"
+	},
+	{
+		"Cuenta": "42200200",
+		"NombreCuenta": "Utilidad en ventas de activo",
+		"Agrupacion": "Otros Ingresos"
+	},
+	{
+		"Cuenta": "51010100",
+		"NombreCuenta": "Sueldos directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050100",
+		"NombreCuenta": "Percepciones extraordinarias directas",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050200",
+		"NombreCuenta": "Prestaciones de personal directo",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050300",
+		"NombreCuenta": "Fondo de ahorro directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050400",
+		"NombreCuenta": "Seguros al personal directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050600",
+		"NombreCuenta": "Otras prestaciones directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050700",
+		"NombreCuenta": "Aguinaldo directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050800",
+		"NombreCuenta": "Prima vacacional directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51050900",
+		"NombreCuenta": "Previsión social directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51051100",
+		"NombreCuenta": "Cuotas de seguridad social directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51051200",
+		"NombreCuenta": "Aportaciones para vivienda directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51051300",
+		"NombreCuenta": "Aportaciones para el retiro directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51051400",
+		"NombreCuenta": "Impuestos sobre nómina directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51051500",
+		"NombreCuenta": "Otros salariales directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51058400",
+		"NombreCuenta": "Liquidaciones directas",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51100010",
+		"NombreCuenta": "Costo de ventas",
+		"Agrupacion": "Costo de Ventas"
+	},
+	{
+		"Cuenta": "51100100",
+		"NombreCuenta": "Honorarios directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51100150",
+		"NombreCuenta": "Honorarios asimilables a sueldos directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51100500",
+		"NombreCuenta": "Honorarios sociedades profesionales directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51100510",
+		"NombreCuenta": "Servicios profesionales directos",
+		"Agrupacion": "Otros Costos y Gastos de Operación"
+	},
+	{
+		"Cuenta": "51200010",
+		"NombreCuenta": "Gastos de venta",
+		"Agrupacion": "CLASIFICACIÓN PENDIENTE"
+	}
+]
